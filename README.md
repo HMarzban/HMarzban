@@ -59,6 +59,6 @@ A browser arcade game with 2D and 3D views of the same simulation.
 
 Learning **Elixir and Zig**. Open to work on real-time, local-first, and collaborative applications.
 
-Earlier contributions: [Etherpad](https://github.com/ether/etherpad/pull/6152), [Mozilla](https://github.com/mozilla/addons-frontend/pull/6890), [Liara](https://github.com/liara-cloud/cli/pull/4). [Earlier projects](EARLIER-WORK.md).
+Earlier contributions: [Etherpad](https://github.com/ether/etherpad/pull/6152), [Mozilla](https://github.com/mozilla/addons-frontend/pull/6890), [Liara](https://github.com/liara-cloud/cli/pull/4). [See what I’ve built](EARLIER-WORK.md).
 
 [Email](mailto:marzban98@gmail.com) · [X](https://x.com/mhossein_)
