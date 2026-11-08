@@ -5,7 +5,7 @@
   <img src="assets/profile-signature/light.gif" alt="Harvey" width="280" height="85" />
 </picture>
 
-I build web apps and developer tools. Lately, I’ve been working on collaborative editors and spending a lot of time on how the interface feels.
+Hi, I’m Harvey. I build web apps and developer tools. Lately, I’ve been working on collaborative editors and spending a lot of time on how the interface feels.
 
 ### 01 — Editing together
 
@@ -13,13 +13,23 @@ I build web apps and developer tools. Lately, I’ve been working on collaborati
 
 A playground for links, themes, and shared text. I also contribute editor extensions and real-time collaboration to docs.plus. [Build notes](case-studies/docs-plus-builds.md).
 
-### 02 — Interface experiments
+### 02 — Tiptap extensions
+
+Open-source extensions for Tiptap 3. I build them for docs.plus and publish them on npm. Each one works with or without a framework.
+
+| Extension | What it does | Downloads |
+| :--- | :--- | :--- |
+| **HyperMultimedia**<br>[npm](https://www.npmjs.com/package/@docs.plus/extension-hypermultimedia) · [source](https://github.com/docs-plus/docs.plus/tree/main/extensions/extension-hypermultimedia) | Images, audio, video, and embeds from YouTube, Vimeo, SoundCloud, Spotify, X, and Loom. Each one gets a caption and a media toolbar. | [![HyperMultimedia downloads per month](https://badgen.net/npm/dm/@docs.plus/extension-hypermultimedia?label=)](https://www.npmjs.com/package/@docs.plus/extension-hypermultimedia) |
+| **Mermaid**<br>[npm](https://www.npmjs.com/package/@docs.plus/extension-mermaid) · [source](https://github.com/docs-plus/docs.plus/tree/main/extensions/extension-mermaid) | Turns Mermaid code blocks into live SVG diagrams that redraw as you type. Drawn by Pele and loaded on demand. | [![Mermaid downloads per month](https://badgen.net/npm/dm/@docs.plus/extension-mermaid?label=)](https://www.npmjs.com/package/@docs.plus/extension-mermaid) |
+| **Hyperlink**<br>[npm](https://www.npmjs.com/package/@docs.plus/extension-hyperlink) · [source](https://github.com/docs-plus/docs.plus/tree/main/extensions/extension-hyperlink) | Autolinks web addresses, emails, and phone numbers as you type. Adds popovers to create, preview, and edit links. | [![Hyperlink downloads per month](https://badgen.net/npm/dm/@docs.plus/extension-hyperlink?label=)](https://www.npmjs.com/package/@docs.plus/extension-hyperlink) |
+
+### 03 — Interface experiments
 
 [Matsu theme](https://hmarzban.github.io/daisyui-matsu-theme/) · [Avatar maker](https://hmarzban.github.io/notion-avatar-generator/)
 
 Matsu adds paper textures and warm colors to DaisyUI. The avatar maker lets you choose parts from DrawKit’s artwork and export the result.
 
-### 03 — Something to play
+### 04 — Something to play
 
 [Fusegrid](https://hmarzban.github.io/fusegrid/)
 
