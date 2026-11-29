@@ -31,9 +31,9 @@ Matsu adds paper textures and warm colors to DaisyUI. The avatar maker lets you 
 
 ### 04 — Developer tools
 
-[macup](https://hmarzban.github.io/macup/) · [Source](https://github.com/HMarzban/macup)
+[macup](https://hmarzban.github.io/macup/) · [nextcost](https://hmarzban.github.io/nextcost/)
 
-A macOS updater in Go with a Bubble Tea terminal UI. Runs Homebrew, language toolchains, editor extensions, and app updates in parallel, with opt-in background runs and offline rollback.
+macup is a macOS updater in Go with a Bubble Tea terminal UI, parallel runs, opt-in background updates, and offline rollback. nextcost is a Claude Code plugin that shows the prompt-cache countdown, re-warm price, session spend, and usage limits above the prompt.
 
 ### 05 — Something to play
 

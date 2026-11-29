@@ -74,7 +74,9 @@ The [awesome-tiptap](https://github.com/ueberdosis/awesome-tiptap) list has 798 
 
 [Website](https://hmarzban.github.io/macup/) · [Source](https://github.com/HMarzban/macup) · [Releases](https://github.com/HMarzban/macup/releases)
 
-**[nextcost](https://hmarzban.github.io/nextcost/)** is a Claude Code plugin. It shows the cache countdown, session cost and limits in a live status band. [Source](https://github.com/HMarzban/nextcost), 5 stars.
+**[nextcost](https://hmarzban.github.io/nextcost/)** is a Claude Code plugin that draws a live band above the prompt in the terminal and desktop app, with no tokens or network calls. It shows the prompt-cache countdown, re-warm price, session spend, context fill and 5-hour and weekly limits.
+
+[Website](https://hmarzban.github.io/nextcost/) · [Source](https://github.com/HMarzban/nextcost) (5 stars) · [Releases](https://github.com/HMarzban/nextcost/releases)
 
 ## Something to play
 
