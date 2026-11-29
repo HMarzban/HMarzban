@@ -29,7 +29,13 @@ Open-source extensions for Tiptap 3. I build them for docs.plus and publish them
 
 Matsu adds paper textures and warm colors to DaisyUI. The avatar maker lets you choose parts from DrawKit’s artwork and export the result.
 
-### 04 — Something to play
+### 04 — Developer tools
+
+[macup](https://hmarzban.github.io/macup/) · [Source](https://github.com/HMarzban/macup)
+
+A macOS updater in Go with a Bubble Tea terminal UI. Runs Homebrew, language toolchains, editor extensions, and app updates in parallel, with opt-in background runs and offline rollback.
+
+### 05 — Something to play
 
 [Fusegrid](https://hmarzban.github.io/fusegrid/)
 
@@ -39,7 +45,7 @@ A browser arcade game with 2D and 3D views of the same simulation.
 
 | Area | What I work with |
 | :--- | :--- |
-| Languages | JavaScript, TypeScript |
+| Languages | JavaScript, TypeScript, Go |
 | Interfaces | React, Next.js, Tailwind CSS |
 | Collaborative editing | Tiptap, ProseMirror, Hocuspocus, Yjs |
 | Backend | Node.js, PostgreSQL, Supabase |

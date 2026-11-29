@@ -63,6 +63,19 @@ The [awesome-tiptap](https://github.com/ueberdosis/awesome-tiptap) list has 798 
 - [Matsu theme](https://hmarzban.github.io/daisyui-matsu-theme/) adds paper textures and warm colors to DaisyUI 5 and Tailwind 4, with a CLI installer. It is inspired by [Matt Wierzbicki’s Matsu theme](https://matsu-theme.vercel.app/). [Source](https://github.com/HMarzban/daisyui-matsu-theme), 42 stars.
 - [Avatar maker](https://hmarzban.github.io/notion-avatar-generator/) builds a Notion-style avatar from layered parts and exports a 1024×1024 PNG. The artwork is by [DrawKit](https://www.drawkit.com/illustrations/notion-style-avatar-creator). [Source](https://github.com/HMarzban/notion-avatar-generator), 13 stars.
 
+## Developer tools
+
+**[macup](https://hmarzban.github.io/macup/)** is a macOS update tool written in Go with a Bubble Tea terminal UI. It runs Homebrew, language toolchains, editor extensions, Mac App Store and container checks in parallel across five lanes.
+
+- **Opt-in background Autopilot** via `launchd` that checks battery, thermal load, metered networks, active calls and builds before running, with no macOS privacy prompts.
+- **Offline rollback and running-app protection.** Pre-fetches open casks, applies eligible updates after you quit with APFS Copy-on-Write backups, and keeps prior Homebrew Cellar kegs for seven days.
+- **Seven-tab interactive report** with adaptive dark and light themes, unmanaged `/Applications` audits, `Brewfile` snapshots and `--json` / `--md` output.
+- **Universal macOS binary** for Apple Silicon and Intel, installed from [my Homebrew tap](https://github.com/HMarzban/homebrew-tap) (`brew install HMarzban/tap/macup`). Listed in [awesome-mac](https://github.com/jaywcjlove/awesome-mac/pull/5217).
+
+[Website](https://hmarzban.github.io/macup/) · [Source](https://github.com/HMarzban/macup) · [Releases](https://github.com/HMarzban/macup/releases)
+
+**[nextcost](https://hmarzban.github.io/nextcost/)** is a Claude Code plugin. It shows the cache countdown, session cost and limits in a live status band. [Source](https://github.com/HMarzban/nextcost), 5 stars.
+
 ## Something to play
 
 **[Fusegrid](https://hmarzban.github.io/fusegrid/)** is a bomb-grid arcade game that runs in your browser. Switch between Classic 2D, Pixel and Real 3D at any time, with no reload.
@@ -73,10 +86,6 @@ The [awesome-tiptap](https://github.com/ueberdosis/awesome-tiptap) list has 798 
 - **No bundler, no build step and zero npm runtime dependencies.** The simulation is deterministic: same seed and same inputs give the same outcome.
 
 [Play Fusegrid](https://hmarzban.github.io/fusegrid/) · [Source](https://github.com/HMarzban/fusegrid)
-
-## Developer tools
-
-- [nextcost](https://hmarzban.github.io/nextcost/) is a Claude Code plugin. It shows the cache countdown, session cost and limits in a live status band. [Source](https://github.com/HMarzban/nextcost), 5 stars.
 
 ## Earlier projects
 
